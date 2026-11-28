@@ -349,7 +349,6 @@ a {
 /* styles for <main>, aka the html tag which all page content is rendered inside of */
 /* change padding and margin as desired  */
 main {
-  background-color: light-dark(#ffffff, #000000);
   color: light-dark(#000000, #ffffff);
   flex: 1;
   padding: 50px;
@@ -365,6 +364,7 @@ li {
 
 /* style for standard box of content */
 .content-box {
+  background-color: light-dark(#f3f3f3, #222222);
   padding: 20px;
   max-width: 760px;
   margin: 20px auto;
