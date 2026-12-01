@@ -2,6 +2,7 @@
 	$pageTitle = $pageTitle ?? 'Tigersay';
 	$activeNav = $activeNav ?? '';
 	$cssFile = $cssFile ?? '';
+	$path = $path ?? '';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -20,13 +21,16 @@
 		})();
 	</script>
 	<title><?php echo htmlspecialchars($pageTitle); ?> — Tigersay</title>
-	<link href="assets/css/styles.css" rel="stylesheet">
+	<?php
+		echo '<link href="' . $path . 'assets/css/styles.css" rel="stylesheet">';
+	?>
 	<?php
 		if (!empty($cssFile)) {
 			echo '<link href="assets/css/' . htmlspecialchars($cssFile) . '" rel="stylesheet">';
 		}
 	?>
 	<script src="assets/scripts/themeToggle.js" defer></script>
+	<script src="assets/scripts/navToggle.js" defer></script>
 </head>
 <body>
 

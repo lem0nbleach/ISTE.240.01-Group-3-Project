@@ -1,7 +1,11 @@
 h1 {
-    text-decoration: underline;
-    text-underline-offset: 10px;
-    padding: 5px;
+    font-size: 55px;
+
+    box-sizing: border-box;
+    max-width: 1000px;
+    margin: 0 auto 15px;
+    padding: 0 5px;
+    text-align: left;
 }
 
 .glossary-layout {
@@ -14,20 +18,14 @@ h1 {
 
 .glossary-section {
     padding: 30px;
-    border-radius: 12px;
-    background-color: rgba(255, 255, 255, 0.1);
-    border: 1px solid #e5e7eb;
-}
-
-.glossary-section {
-    padding: 30px;
-    border-radius: 12px;
-    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    background-color: light-dark(#f3f3f3, #222222);
 }
 
 .glossary-section h2 {
+    font-size: 34px;
     color: white;
-    margin: 0 0 20px;
+    margin: 0 0 10px;
 }
 
 .glossary-section > a h2:hover {
@@ -71,4 +69,22 @@ h1 {
     margin: 0;
     line-height: 1.6;
     max-width: 65ch;
+}
+
+/* Stack the term above its definition on narrow screens. */
+@media (max-width: 800px) {
+    .glossary-layout {
+        margin: 24px auto 48px;
+        gap: 20px;
+    }
+
+    .glossary-section {
+        padding: 18px;
+    }
+
+    .glossary-list li {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        padding: 20px 0;
+    }
 }
