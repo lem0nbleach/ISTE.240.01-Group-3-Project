@@ -22,12 +22,6 @@ h1 {
     background-color: light-dark(#f3f3f3, #222222);
 }
 
-.glossary-section {
-    padding: 30px;
-    border-radius: 12px;
-    background-color: rgba(255, 255, 255, 0.1);
-}
-
 .glossary-section h2 {
     font-size: 34px;
     color: white;
