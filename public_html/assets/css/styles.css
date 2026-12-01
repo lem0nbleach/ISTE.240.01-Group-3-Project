@@ -446,6 +446,7 @@ p {
 }
 
 .site-footer .footer-links a[aria-current="page"] {
+  color: #69CC4D;
   font-weight: bold;
   text-decoration: none;
 }
