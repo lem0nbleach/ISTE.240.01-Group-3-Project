@@ -41,6 +41,7 @@ function runCommand(command) {
       var username = parts[1].split("@")[0];
       if (username.length <= 8) {
         where = username + "@banjo.rit.edu";
+        box.style.color = "#0e0e0e";
         return "";
       } else {
         return "Invalid SSH command. Username must be 8 characters or less. Hint: " + steps[step].hint;
@@ -81,9 +82,9 @@ document.getElementById('ssh-form').addEventListener('submit', function(event) {
   if (step === 1) {
     print("Connection successful");
     step++;
+    box.style.color = "#69CC4D";
     promptUser();
-  }
-  else {
+  } else {
     if (checkCommand(typed)) {
       var output = runCommand(typed);
       if (output !== "") {
