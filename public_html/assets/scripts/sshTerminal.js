@@ -26,7 +26,7 @@ function print(text) {
 
 function promptUser() {
   if (step === 1) {
-    prompt.innerHTML = "(" + where + ")" + " Password: ";
+    prompt.innerHTML = "(" + where.split("(")[1].split(")")[0] + "@banjo.rit.edu" + ") Password: ";
   }
   else {
     prompt.innerHTML = where + " $ ";
@@ -40,7 +40,7 @@ function runCommand(command) {
     if (parts.length === 2 && parts[1].includes("@banjo.rit.edu")) {
       var username = parts[1].split("@")[0];
       if (username.length <= 8) {
-        where = username + "@banjo.rit.edu";
+        where = "banjo.rit.edu(" + username + ")";
         box.style.color = "#0e0e0e";
         return "";
       } else {
