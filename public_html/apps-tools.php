@@ -12,6 +12,22 @@
 	<section class="content-box">
 		<h2>SSH (Secure Shell)</h2>
 		<p>SSH is a protocol that allows users to remotely and securely access systems. It is very commonly used in unix environments when on-site administration of the target server or machine cannot be accomplished.</p>
+		<h2>Commands for a basic SSH connection</h2>
+		<ul>
+			<li>'ssh user@hostname' - This allows you to connect to the remote server using your credentials</li>
+			<li>'exit' - This allows you to close the SSH connection</li>
+		</ul>
+		<h2>Try it yourself!</h2>
+		<p>Try connecting to RIT's banjo.rit.edu server using SSH. List the contents, and then exit the session.</p>
+		<p><b>REMEMBER: Never enter your real password on a practice terminal </b></p>
+		<div class="terminal">
+			<div class="screen" id="ssh-screen"></div>
+			<form id="ssh-form">
+				<span class="prompt" id="ssh-prompt"></span>
+				<input class="entry" id="ssh-entry" autocomplete="off" placeholder="Enter commands here">
+			</form>
+			<script src="assets/scripts/sshTerminal.js"></script>
+		</div>
 		<a href="<?= $path . 'apps-tools/ssh.php'?>">Learn More</a>
 	</section>
 
