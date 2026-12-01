@@ -1,15 +1,15 @@
 <nav class="site-nav" aria-label="Main">
 	<div class="home-logo">
-		<img class="logo-white" src="assets/images/tigersay-logo/white_logo_embellished.PNG" alt="">
-		<img class="logo-dark" src="assets/images/tigersay-logo/dark_logo_embellished.PNG" alt="">
-		<a href="index.php" class="<?php echo $activeNav === 'home' ? 'active' : ''; ?>"<?php echo $activeNav === 'home' ? ' aria-current="page"' : ''; ?>>&lt;Tigersay!&gt;</a>
+		<?php echo '<img class="logo-white" src="' . $path . 'assets/images/tigersay-logo/white_logo_embellished.PNG" alt="">'; ?>
+		<?php echo '<img class="logo-dark" src="' . $path . 'assets/images/tigersay-logo/dark_logo_embellished.PNG" alt="">'; ?>
+		<a href="<?= $path ?>index.php" class="<?php echo $activeNav === 'home' ? 'active' : ''; ?>"<?php echo $activeNav === 'home' ? ' aria-current="page"' : ''; ?>>&lt;Tigersay!&gt;</a>
 	</div>
-	<a href="basics.php" class="<?php echo $activeNav === 'basics' ? 'active' : ''; ?>"<?php echo $activeNav === 'basics' ? ' aria-current="page"' : ''; ?>>Basics</a>
-	<a href="permissions.php" class="<?php echo $activeNav === 'permissions' ? 'active' : ''; ?>"<?php echo $activeNav === 'permissions' ? ' aria-current="page"' : ''; ?>>Permissions</a>
-	<a href="apps-tools.php" class="<?php echo $activeNav === 'apps' ? 'active' : ''; ?>"<?php echo $activeNav === 'apps' ? ' aria-current="page"' : ''; ?>>Apps &amp; Tools</a>
-	<a href="glossary.php" class="<?php echo $activeNav === 'glossary' ? 'active' : ''; ?>"<?php echo $activeNav === 'glossary' ? ' aria-current="page"' : ''; ?>>Glossary</a>
-	<a href="references.php" class="<?php echo $activeNav === 'references' ? 'active' : ''; ?>"<?php echo $activeNav === 'references' ? ' aria-current="page"' : ''; ?>>References</a>
-	<a href="about.php" class="<?php echo $activeNav === 'about' ? 'active' : ''; ?>"<?php echo $activeNav === 'about' ? ' aria-current="page"' : ''; ?>>About</a>
+	<a href="<?= $path ?>basics.php" class="<?php echo $activeNav === 'basics' ? 'active' : ''; ?>"<?php echo $activeNav === 'basics' ? ' aria-current="page"' : ''; ?>>Basics</a>
+	<a href="<?= $path ?>permissions.php" class="<?php echo $activeNav === 'permissions' ? 'active' : ''; ?>"<?php echo $activeNav === 'permissions' ? ' aria-current="page"' : ''; ?>>Permissions</a>
+	<a href="<?= $path ?>apps-tools.php" class="<?php echo $activeNav === 'apps' ? 'active' : ''; ?>"<?php echo $activeNav === 'apps' ? ' aria-current="page"' : ''; ?>>Apps &amp; Tools</a>
+	<a href="<?= $path ?>glossary.php" class="<?php echo $activeNav === 'glossary' ? 'active' : ''; ?>"<?php echo $activeNav === 'glossary' ? ' aria-current="page"' : ''; ?>>Glossary</a>
+	<a href="<?= $path ?>references.php" class="<?php echo $activeNav === 'references' ? 'active' : ''; ?>"<?php echo $activeNav === 'references' ? ' aria-current="page"' : ''; ?>>References</a>
+	<a href="<?= $path ?>about.php" class="<?php echo $activeNav === 'about' ? 'active' : ''; ?>"<?php echo $activeNav === 'about' ? ' aria-current="page"' : ''; ?>>About</a>
 
 	<button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="true" aria-label="Switch to light mode">
 		<svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
