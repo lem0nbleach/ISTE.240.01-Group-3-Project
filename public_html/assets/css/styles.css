@@ -419,8 +419,7 @@ p {
 
 /* footer styles are here */
 .site-footer {
-  width: 100%;
-  margin: 0;
+  margin: 0 auto;
   padding: 0;
   text-align: center;
   background-color: light-dark(#ffffff, #000000);
