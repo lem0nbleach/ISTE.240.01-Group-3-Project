@@ -69,6 +69,19 @@
 			Understanding permission formatting and octal values makes it easier to manage files, control access, and use commands like <code>chmod</code> safely. 
 			These permissions are commonly used when working with scripts, shared directories, and system files.
 		</p>
+
+		<h3>Try each permission change in this terminal.</h3>
+		<p>First, list the files and their permissions. Next, use chmod to change my-script.sh giving the owner read, write, and execute permissions, and the group and other users read and execute permissions.</p>
+		<p>Then, use chmod to add the <b>write</b> permission to my-file.txt without changing its existing read or write permissions.</p>
+		<p>Lastly, list the files and their permissions again to verify the changes.</p>
+		<div class="terminal">
+			<div class="screen" id="perms-screen"></div>
+			<form id="perms-form">
+				<span class="prompt" id="perms-prompt"></span>
+				<input class="entry" id="perms-entry" autocomplete="off" placeholder="Enter commands here">
+			</form>
+			<script src="assets/scripts/permissionsTerminal.js"></script>
+		</div>
 	</section>
 	<!-- Page content goes here. Each page sets $pageTitle and $activeNav above. -->
 
