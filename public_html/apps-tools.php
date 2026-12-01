@@ -7,7 +7,7 @@
 ?>
 
 	<h1>Apps &amp; Tools</h1>
-	<p>There are many applications and tools that are essential when working with Unix-based operating systems. Whether you're remotely accessing another computer, transferring files between systems, or editing files directly through the terminal, understanding these tools is an important part of becoming comfortable with Unix. In this section, we’ll explore three commonly used tools: SSH, SFTP, and nano.</p>
+	<p id="page-subheader">There are many applications and tools that are essential when working with Unix-based operating systems. Whether you're remotely accessing another computer, transferring files between systems, or editing files directly through the terminal, understanding these tools is an important part of becoming comfortable with Unix. In this section, we’ll explore three commonly used tools: SSH, SFTP, and nano.</p>
 
 	<section class="content-box">
 		<h2>SSH (Secure Shell)</h2>
