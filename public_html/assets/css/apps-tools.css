@@ -1,0 +1,38 @@
+h1 {
+    font-size: 55px;
+
+    box-sizing: border-box;
+    max-width: 1000px;
+    margin: 40px auto 15px;
+    padding: 0 20px;
+    text-align: left;
+}
+
+#page-subheader {
+    box-sizing: border-box;
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+
+    text-align: left;
+    line-height: 1.7;
+
+    color: lightgray;
+}
+
+.content-box {
+    box-sizing: border-box;
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 30px;
+}
+
+.content-box h2 {
+    margin: 0 0 15px;
+}
+
+.content-box p {
+    max-width: 80ch;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}

@@ -353,7 +353,6 @@ main {
   flex: 1;
   padding: 50px;
   margin: 30px 40px;
-  
 }
 
 li {
@@ -362,13 +361,24 @@ li {
   line-height: 1.6;
 }
 
+p {
+  max-width: 85ch;
+}
+
+p {
+  max-width: 85ch;
+}
+
 /* style for standard box of content */
 .content-box {
+  box-sizing: border-box;
   background-color: light-dark(#f3f3f3, #222222);
   padding: 20px;
+  margin: 20px auto;
   max-width: 760px;
   margin: 20px auto;
   border-radius: 10px;
+  max-width: 1000px;
 }
 
 .content-box h2 {
