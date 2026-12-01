@@ -1,7 +1,7 @@
 <?php
 	$pageTitle = 'Apps & Tools';
 	$activeNav = 'apps';
-	$cssFile = 'apps-tools.css';
+	$cssFile = 'content-page.css';
 	$path = './';
 	include $path . 'assets/inc/header.php';
 ?>

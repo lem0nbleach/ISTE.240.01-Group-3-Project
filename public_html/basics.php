@@ -1,7 +1,7 @@
 <?php
 	$pageTitle = 'Basics';
 	$activeNav = 'basics';
-	$cssFile = 'basics.css';
+	$cssFile = 'content-page.css';
 	$path = './';
 	include $path . 'assets/inc/header.php';
 ?>
