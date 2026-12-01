@@ -34,6 +34,29 @@
 	<section class="content-box">
 		<h2>SFTP (Secure File Transfer Protocol)</h2>
 		<p>SFTP is a protocol which allows users to upload, download, and manage files between two computers. This protocol is built on SSH, allowing the transfer of files to be secure.</p>
+		<h2>Try it yourself!</h2>
+		<p>Commands for Basic SFTP usage include connecting to a server, listing files, uploading, and downloading files.</p>
+		<ul>
+			<li>'sftp user@hostname' - Connect to the remote server using SFTP</li>
+			<li>'ls' - List files in the current remote directory</li>
+			<li>'lls' - List files in the current local directory</li>
+			<li>'get remote-filename new-local-filename' - Download a file from the remote server into a new filename (optional)</li>
+			<li>'put local-filename new-remote-filename' - Upload a file to the remote server into a new filename (optional)</li>
+			<li>'exit' - Close the SFTP session</li>
+		</ul>
+
+		<p>Try connecting to RIT's banjo.rit.edu server using SFTP and list the contents of both the remote and local directories.</p>
+		<p>Next, download the remote file using the same name. Then, upload your local file under the name new-remote-file.txt.</p>
+		<p>Lastly, list the contents of the remote directory again to verify the changes and then exit the session</p>
+		<p><b>REMEMBER: Never enter your real password on a practice terminal </b></p>
+		<div class="terminal">
+			<div class="screen" id="sftp-screen"></div>
+			<form id="sftp-form">
+				<span class="prompt" id="sftp-prompt"></span>
+				<input class="entry" id="sftp-entry" autocomplete="off" placeholder="Enter commands here">
+			</form>
+			<script src="assets/scripts/sftpTerminal.js"></script>
+		</div>
 		<a href="<?= $path . 'apps-tools/sftp.php'?>">Learn More</a>
 	</section>
 
