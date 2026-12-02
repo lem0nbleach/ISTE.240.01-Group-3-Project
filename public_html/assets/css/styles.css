@@ -579,3 +579,12 @@ img {
   }
 }
 
+/* Team member role labels */
+:root[data-theme="light"] body .team-grid .team-member > span {
+    color: #000000 !important;
+}
+
+:root[data-theme="dark"] body .team-grid .team-member > span {
+    color: #ffffff !important;
+}
+
