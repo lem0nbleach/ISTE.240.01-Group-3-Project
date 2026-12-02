@@ -10,12 +10,12 @@
 	<p id="page-subheader">SSH is how people in your school most often reach a server — you use it to log into the school's machines from your own computer.</p>
 
 	<section class="content-box">
-		<h2>What is SSH?</h2>
+		<h2>What is <span id="ssh">SSH</span>?</h2>
 		<p>SSH is a protocol that allows users to remotely and securely access systems. It is very commonly used in unix environments when on-site administration of the target server or machine cannot be accomplished.</p>
 
 		<h2>Commands for a basic SSH connection</h2>
 		<ul>
-			<li>'ssh user@hostname' - This allows you to connect to the remote server using your credentials</li>
+			<li>'ssh user@<span id="hostname">hostname</span>' - This allows you to connect to the remote server using your credentials</li>
 			<li>'exit' - This allows you to close the SSH connection</li>
 		</ul>
 

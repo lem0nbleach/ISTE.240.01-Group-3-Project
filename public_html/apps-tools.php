@@ -10,7 +10,7 @@
 	<p id="page-subheader">There are many applications and tools that are essential when working with Unix-based operating systems. Whether you're remotely accessing another computer, transferring files between systems, or editing files directly through the terminal, understanding these tools is an important part of becoming comfortable with Unix. In this section, we’ll explore two commonly used tools: SFTP and nano. To connect to a server, see the SSH section.</p>
 
 	<section class="content-box">
-		<h2>SFTP (Secure File Transfer Protocol)</h2>
+		<h2><span id="sftp">SFTP</span> (Secure File Transfer Protocol)</h2>
 		<p>SFTP is a protocol which allows users to upload, download, and manage files between two computers. This protocol is built on SSH, allowing the transfer of files to be secure.</p>
 		<h2>Try it yourself!</h2>
 		<p>Commands for Basic SFTP usage include connecting to a server, listing files, uploading, and downloading files.</p>
@@ -39,7 +39,7 @@
 	</section>
 
 	<section class="content-box">
-		<h2>Nano</h2>
+		<h2><span id="nano">Nano</span></h2>
 		<p>Nano is a terminal based text editor commonly available on unix systems. It provides a native way to create, view, and edit text files without needing a complex graphical user interface.</p>
 		<a href="<?= $path . 'apps-tools/nano.php'?>">Learn More</a>
 	</section>

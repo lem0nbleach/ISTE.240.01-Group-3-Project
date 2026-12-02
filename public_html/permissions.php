@@ -10,9 +10,9 @@
 	<p id="page-subheader">What a site may ask of your device — and what happens when you say yes.</p>
 
 	 <section class="content-box">
-		<h2>Understanding Unix Permissions</h2>
+		<h2>Understanding Unix <span id="permissions">Permissions</span></h2>
 		<p>In Unix systems, permissions determine who can access files and directories and what actions they are allowed to perform. 
-			Every file and directory has permissions assigned to its owner, a group, and other users on the system. 
+			Every file and directory has permissions assigned to its <span id="owner-group-other">owner, a group, and other users</span> on the system. 
 			These permissions help protect files from unauthorized access, modification, or deletion. Permissions are especially important on shared systems where multiple users may have access to the same files and directories.
 		</p>
 		<p>
@@ -20,7 +20,7 @@
 			Read permissions allow a user to view the contents of a file or directory, write permissions allow a user to modify a file or directory, and execute permissions allow a user to run a file as a program or script. 
 			For directories, these permissions affect the ability to view contents, create or remove files, and access the directory.
 		</p>
-		<h3>Permission Types</h3>
+		<h3><span id="permission-types">Permission Types</span></h3>
 		<ul>
 			<li><code>r</code> - Read permission. Allows a user to read the contents of a file or list the contents of a directory.</li>
 			<li><code>w</code> - Write permission. Allows a user to modify a file or create, remove, and modify entries within a directory.</li>
@@ -31,7 +31,7 @@
 	<section class="content-box">
 		<h3>Viewing Permissions</h3>
 		<p>
-			Use the <code>ls -l</code> command to display a detailed listing of files and directories, including their permissions. The first column displays the permissions assigned to the owner, group, and other users.
+			Use the <code id="ls-l">ls -l</code> command to display a detailed listing of files and directories, including their permissions. The first column displays the permissions assigned to the owner, group, and other users.
 		</p>
 		<pre><code>ls -l
 		-rwxr-xr-- 1 user group 1024 Nov 10 12:00 my-script.sh
@@ -43,7 +43,7 @@
 	</section>
 
 	<section class="content-box">
-		<h2>Permission Formatting &amp; Octal Representation</h2>
+		<h2>Permission Formatting &amp; <span id="octal-notation">Octal Representation</span></h2>
 		<p>
 			Unix permissions are displayed as a string of ten characters. 
 			The first character identifies the file type, while the remaining nine characters represent permissions for the owner, group, and other users. 
@@ -55,7 +55,7 @@
 			Adding these values together produces a number between 0 and 7 for each permission group. 
 			These numbers can be used with the <code>chmod</code> command to modify file permissions.
 		</p>
-		<h3>Changing Permissions with chmod</h3>
+		<h3>Changing Permissions with <span id="chmod">chmod</span></h3>
 		<p>
 			The <code>chmod</code> command is used to change file or directory permissions. 
 			Permissions can be modified using either octal notation or symbolic notation.
