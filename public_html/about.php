@@ -14,10 +14,10 @@
 		<section class="team-member">
 			<div class="member-header">
 				<h2>Merlin!</h2>
-				<img src="https://placecats.com/300/300" alt="Headshot of Tigersay team member">
+				<img src="./assets/images/team_photos/merlin_hooray.jpeg" alt="a VERY distorted picture of Merlin with a pointed wizard hat">
 			</div>
 			<span>Team Leader</span>
-			<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nihil, est. Unde sunt esse consectetur non cupiditate dolorum quos qui quia earum ut quis reprehenderit perspiciatis, adipisci ex laudantium, deleniti magnam.</p>
+			<p>Design Doc Warrior & Computer User for 2 Years Total! I learned a whole lot working on this project :-)</p>
 		</section>
 
 		<section class="team-member">
@@ -55,6 +55,15 @@
 			</div>
 			<span>Content Creator / Strategist</span>
 			<p>I love coding so much and making websites and web and mobile two. I helped develop the main content pages and writing php. I wrote a lot of the content initially, but it was refactored later.</p>
+		</section>
+
+		<section class="team-member">
+			<div class="member-header">
+				<h2>Tigersay!</h2>
+				<img src="./assets/images/team_photos/tigersayheadshot.jpeg" alt="a headshot of our mascot">
+			</div>
+			<span>Our Mascot!</span>
+			<p>Friend of cowsay & here to help you learn UNIX!</p>
 		</section>
 
 	</div>
