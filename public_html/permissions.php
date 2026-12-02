@@ -10,7 +10,7 @@
 	<p id="page-subheader">What a site may ask of your device — and what happens when you say yes.</p>
 
 	 <section class="content-box">
-		<h2>File Structure</h2>
+		<h2>Understanding Unix Permissions</h2>
 		<p>In Unix systems, permissions determine who can access files and directories and what actions they are allowed to perform. 
 			Every file and directory has permissions assigned to its owner, a group, and other users on the system. 
 			These permissions help protect files from unauthorized access, modification, or deletion. Permissions are especially important on shared systems where multiple users may have access to the same files and directories.
@@ -27,7 +27,7 @@
 			<li><code>x</code> - Execute permission. Allows a user to run a file or access files and directories within a directory when permitted.</li>
 		</ul>
 	</section>
-	
+
 	<section class="content-box">
 		<h3>Viewing Permissions</h3>
 		<p>

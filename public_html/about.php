@@ -23,10 +23,10 @@
 		<section class="team-member">
 			<div class="member-header">
 				<h2>Mia!</h2>
-				<img src="https://placecats.com/300/300" alt="Headshot of Tigersay team member">
+				<img src="./assets/images/team_photos/mia_clownin_around.jpg" alt="Mia with white and blue clown face paint with two sticks in their mouth, imitating a walrus.">
 			</div>
 			<span>Graphic Designer</span>
-			<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nihil, est. Unde sunt esse consectetur non cupiditate dolorum quos qui quia earum ut quis reprehenderit perspiciatis, adipisci ex laudantium, deleniti magnam.</p>
+			<p>Made the wireframes and visual designs for the website, had a hard time implementing the actual CSS, but my goated team members helped me out! I was chronically confused the whole time and really appreciate everyone's help! </p>
 		</section>
 
 		<section class="team-member">
