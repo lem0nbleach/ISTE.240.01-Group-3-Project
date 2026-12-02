@@ -6,17 +6,6 @@
 	include $path . 'assets/inc/header.php';
 ?>
 
-	<div id = "mySidenav" class = "sidenav">
-		<a href = "javascript:void(0)" class = "closebtn" onclick = "closeNav()">&times;
-		</a>
-		<a href = "#">About</a>
-		<a href = "#">About</a>
-		<a href = "#">About</a>
-		<a href = "#">About</a>
-	</div>
-
-	<span onclick = "openNav()">open</span>
-
 	<h1>Basics</h1>
 	<section class="content-box">
 		<h2>File Structure</h2>
