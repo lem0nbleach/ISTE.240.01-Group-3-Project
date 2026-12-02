@@ -3,6 +3,7 @@
 	$activeNav = 'apps';
 	$cssFile = 'content-page.css';
 	$path = './';
+	$courseComplete = true;
 	include $path . 'assets/inc/header.php';
 ?>
 

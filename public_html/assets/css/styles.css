@@ -384,6 +384,69 @@ p {
   color:#69CC4D;
 }
 
+/* "Next section" call-to-action shown at the end of tutorial pages. */
+.next-section {
+  box-sizing: border-box;
+  max-width: 1000px;
+  margin: 48px auto 0;
+  padding: 28px 32px;
+  border-radius: 10px;
+  background-color: light-dark(#f3f3f3, #222222);
+}
+
+.next-section-label {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: light-dark(#6b6b6b, #9a9a9a);
+}
+
+.next-section-link {
+  display: inline-block;
+  font-size: 24px;
+  font-weight: 600;
+  color: light-dark(#000000, #ffffff);
+  text-decoration: none;
+}
+
+.next-section-link strong {
+  color: #69CC4D;
+}
+
+.next-section-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Completion variant: replaces the link with a congratulations message. */
+.next-section-message {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: light-dark(#000000, #ffffff);
+}
+
+.next-section--complete .next-section-label {
+  color: #69CC4D;
+}
+
+@media (max-width: 800px) {
+  .next-section {
+    margin-top: 32px;
+    padding: 20px;
+  }
+
+  .next-section-link {
+    font-size: 20px;
+  }
+
+  .next-section-message {
+    font-size: 19px;
+  }
+}
+
 /* Styling for pretend unix terminal */
 .terminal {
   background-color: #0e0e0e;

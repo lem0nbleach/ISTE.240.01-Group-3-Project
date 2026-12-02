@@ -1,3 +1,28 @@
+	<?php
+		/* Where "next" points on each page, following the tutorial order.
+		   Pages not listed here show no call-to-action; pages that set
+		   $courseComplete show a completion message instead. */
+		$nextSections = [
+			'home'        => ['title' => 'SSH', 'href' => 'ssh.php'],
+			'ssh'         => ['title' => 'Basics', 'href' => 'basics.php'],
+			'basics'      => ['title' => 'Permissions', 'href' => 'permissions.php'],
+			'permissions' => ['title' => 'Apps & Tools', 'href' => 'apps-tools.php'],
+		];
+		$nextSection = $nextSections[$activeNav] ?? null;
+		$courseComplete = $courseComplete ?? false;
+	?>
+	<?php if ($nextSection) : ?>
+		<section class="next-section">
+			<p class="next-section-label">All done?</p>
+			<a class="next-section-link" href="<?= $path . $nextSection['href'] ?>">Learn about <strong><?= htmlspecialchars($nextSection['title']) ?></strong> next <span aria-hidden="true">&rarr;</span></a>
+		</section>
+	<?php elseif ($courseComplete) : ?>
+		<section class="next-section next-section--complete">
+			<p class="next-section-label">Congratulations</p>
+			<p class="next-section-message">You've completed the tutorial &mdash; nice work!</p>
+		</section>
+	<?php endif; ?>
+
 	</main>
 
 	<footer class="site-footer">
