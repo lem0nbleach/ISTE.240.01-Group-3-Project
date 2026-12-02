@@ -13,7 +13,9 @@
 	<section class="content-box">
 		<h2><span id="sftp">SFTP</span> (Secure File Transfer Protocol)</h2>
 		<p>SFTP is a protocol which allows users to upload, download, and manage files between two computers. This protocol is built on SSH, allowing the transfer of files to be secure.</p>
-		<h2>Try it yourself!</h2>
+	</section>
+	<section class="content-box">
+		<h2>Learn the commands!</h2>
 		<p>Commands for Basic SFTP usage include connecting to a server, listing files, uploading, and downloading files.</p>
 		<ul>
 			<li>'sftp user@hostname' - Connect to the remote server using SFTP</li>
@@ -23,11 +25,18 @@
 			<li>'put local-filename new-remote-filename' - Upload a file to the remote server into a new filename (optional)</li>
 			<li>'exit' - Close the SFTP session</li>
 		</ul>
-
-		<p>Try connecting to RIT's banjo.rit.edu server using SFTP and list the contents of both the remote and local directories.</p>
-		<p>Next, download the remote file using the same name. Then, upload your local file under the name new-remote-file.txt.</p>
-		<p>Lastly, list the contents of the remote directory again to verify the changes and then exit the session</p>
-		<p><b>REMEMBER: Never enter your real password on a practice terminal </b></p>
+	</section>
+	<section class="content-box">
+		<h2>Try it yourself!</h2>
+		<ul>
+			<li>Connect to the remote server using 'sftp user@hostname'</li>
+			<li>List files in the remote directory</li>
+			<li>List files in the local directory</li>
+			<li>Download the 'remote-file.txt' file from the remote server under the same name</li>
+			<li>Upload the 'local-file.txt' file to the remote server with the name 'new-remote-file.txt'</li>
+			<li>List all the files again on the remote server and then the local server</li>
+			<li>Close the SFTP session using 'exit'</li>
+		</ul>
 		<div class="terminal">
 			<div class="screen" id="sftp-screen"></div>
 			<form id="sftp-form">
