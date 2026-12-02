@@ -15,6 +15,7 @@
 	</button>
 
 	<div class="nav-menu" id="nav-menu">
+		<a href="<?= $path ?>ssh.php" class="<?php echo $activeNav === 'ssh' ? 'active' : ''; ?>"<?php echo $activeNav === 'ssh' ? ' aria-current="page"' : ''; ?>>SSH</a>
 		<a href="<?= $path ?>basics.php" class="<?php echo $activeNav === 'basics' ? 'active' : ''; ?>"<?php echo $activeNav === 'basics' ? ' aria-current="page"' : ''; ?>>Basics</a>
 		<a href="<?= $path ?>permissions.php" class="<?php echo $activeNav === 'permissions' ? 'active' : ''; ?>"<?php echo $activeNav === 'permissions' ? ' aria-current="page"' : ''; ?>>Permissions</a>
 		<a href="<?= $path ?>apps-tools.php" class="<?php echo $activeNav === 'apps' ? 'active' : ''; ?>"<?php echo $activeNav === 'apps' ? ' aria-current="page"' : ''; ?>>Apps &amp; Tools</a>
