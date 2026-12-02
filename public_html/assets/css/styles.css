@@ -347,7 +347,7 @@ p {
 .content-box {
   box-sizing: border-box;
   background-color: light-dark(#f3f3f3, #222222);
-  padding: 20px;
+  padding: 50px;
   margin: 20px auto;
   max-width: 760px;
   margin: 20px auto;
