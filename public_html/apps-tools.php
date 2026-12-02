@@ -28,7 +28,7 @@
 	</section>
 	<section class="content-box">
 		<h2>Try it yourself!</h2>
-		<ul>
+		<ol>
 			<li>Connect to the remote server using 'sftp user@hostname'</li>
 			<li>List files in the remote directory</li>
 			<li>List files in the local directory</li>
@@ -36,7 +36,7 @@
 			<li>Upload the 'local-file.txt' file to the remote server with the name 'new-remote-file.txt'</li>
 			<li>List all the files again on the remote server and then the local server</li>
 			<li>Close the SFTP session using 'exit'</li>
-		</ul>
+		</ol>
 		<div class="terminal">
 			<div class="screen" id="sftp-screen"></div>
 			<form id="sftp-form">
