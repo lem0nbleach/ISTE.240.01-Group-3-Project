@@ -26,7 +26,7 @@
 	?>
 	<?php
 		if (!empty($cssFile)) {
-			echo '<link href="assets/css/' . htmlspecialchars($cssFile) . '" rel="stylesheet">';
+			echo '<link href="'. $path . 'assets/css/' . htmlspecialchars($cssFile) . '" rel="stylesheet">';
 		}
 	?>
 	<script src="assets/scripts/themeToggle.js" defer></script>

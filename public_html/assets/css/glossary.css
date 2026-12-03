@@ -56,9 +56,17 @@ h1 {
 }
 
 .glossary-list li a {
-    color: white;
-    font-weight: 600;
-    text-decoration: none;
+  color: light-dark(#000000, #ffffff);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+:root[data-theme="light"] .glossary-list li a {
+  color: #000000;
+}
+
+:root[data-theme="dark"] .glossary-list li a {
+  color: #ffffff;
 }
 
 .glossary-list li a:hover {
