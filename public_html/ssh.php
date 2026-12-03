@@ -2,6 +2,7 @@
 	$pageTitle = 'SSH';
 	$activeNav = 'ssh';
 	$cssFile = 'content-page.css';
+	$hasQuiz = true;
 	$path = './';
 	include $path . 'assets/inc/header.php';
 ?>
@@ -32,4 +33,5 @@
 		</div>
 	</section>
 
+<?php include $path . 'assets/inc/ssh-quiz.php'; ?>
 <?php include $path . 'assets/inc/footer.php'; ?>
