@@ -9,69 +9,130 @@
 	<h1>Glossary</h1>
 	<div class="glossary-layout">
 
-		<!-- TO ADD MORE GLOSSARY PAGES, COPY AND PASTE THE "glossary-section" AND THEN FILL IN INFORMATION THAT IS APPROPRIATE -->
-		<!-- TO ADD MORE WORDS IN THE GLOSSARY, COPY AND PASTE <li> ELEMENTS INSIDE OF "glossary-list" AND FILL IN APPROPRIATE INFORMATION -->
+		<!-- Each "glossary-section" groups terms by the page where they are explained. -->
+		<!-- The section heading links to that page, and each term links to the specific anchor on it. -->
+		<!-- To add a term, copy an <li> and point its <a> at "page.php#anchor", then add that id on the page. -->
+
 		<section class="glossary-section">
-		<!-- changed the overall organization for the glossary, will add links to specfic pages later for each term!-->	
-			<a>
-				<h2>General Terms</h2>
+			<a href="<?= $path ?>index.php">
+				<h2>Home Page</h2>
 			</a>
-			
 			<ul class="glossary-list">
-				
 				<li>
-					<!-- make sure to provide the ID for the word you are trying to reach using a path. /index.php#id-for-word-here -->
-					<!-- the word must be wrapped in an <a> tag with an href of the id. ex <a href="#target-word">word</a> -->
-					<a href="#operating-system" rel="noopener">Operating System</a>
-					<p>(often abbreviated to OS) <strong> Essentially the group of instructions that interact with the hardware (which are the physical components) of the computer and makes it work.</strong> The instructions that make your computer function as it does are called software and the "core" software that makes the computer work is the operating system. The UNIX operating system specifically consists of three parts: the kernel, shell, and programs.</p>
+					<a href="<?= $path ?>index.php#unix">Unix</a>
+					<p>A family of operating systems descended from the original AT&amp;T and Bell Labs system. Linux, macOS, and BSD are common modern examples.</p>
 				</li>
-
 				<li>
-					<a href="#shell" rel="noopener">The shell</a>
-					<p><strong>allows a user to communicate with the operating system's kernel.</strong> <br><br> UNIX's shell is a command-line interface (CLI)! Other shells also have a graphical user interface (GUI). CLI programs are the simple text input terminal, while GUI programs are an interactive visual representation of the computer. GUIs are harder on a computer to process and create in real time, but they're the "drag & drop" accessible interface many people are used to using.</p>
+					<a href="<?= $path ?>index.php#unix-philosophy">Unix philosophy</a>
+					<p>The design approach where each program does one small job well and programs communicate through a standard interface, keeping the system maintainable and easy to replace piece by piece.</p>
 				</li>
-
 				<li>
-					<a href="#kernel" rel="noopener">The kernel</a>
-					<p>the part of the operating system that communicates with and handles the hardware of the computer. It controls what time is spent on programs, as well as memory use and file storage.</p>
+					<a href="<?= $path ?>index.php#command-line">Command line (CLI)</a>
+					<p>A text-based interface for running programs by typing commands. Unix relies on it heavily for its robustness, short development time, and lightweight feel.</p>
 				</li>
+			</ul>
+		</section>
 
+		<section class="glossary-section">
+			<a href="<?= $path ?>ssh.php">
+				<h2>SSH</h2>
+			</a>
+			<ul class="glossary-list">
 				<li>
-				<a href="#files" rel="noopener">Files</a>
-					<p> the structures that UNIX organizes data and programs into.</p>
+					<a href="<?= $path ?>ssh.php#ssh">SSH (Secure Shell)</a>
+					<p>A protocol for securely logging into a remote system and running commands on it. It is how you usually reach a shared server such as a school machine.</p>
 				</li>
-
 				<li>
-					<a href="#directories" rel="noopener">Directories</a>
-					<p><strong>often called "folders", essentially containers for files.</strong>
-					There are some specific terms used to refer to them and some simply exist as a part of the system hierarchy:
-					<br><br>
-					- <strong>root directory:</strong> represented by "/", is the directory at the very "top" of the filesystem. 
-					<br>
-					- <strong>subdirectory:</strong> a directory contained within another directory
-					<br>
-					- <strong>parent directory:</strong> a term used to refer to a directory that contains other directories
-					<br>
-					- <strong>child directory:</strong> the directory contained in the parent directory
-					<br>
-					- <strong>home directory:</strong> “/home” - used to store personal data for a user. When you log into another computer running UNIX (a UNIX host), it's the working directory that UNIX sets for the user who has logged in. 
-					</p>
+					<a href="<?= $path ?>ssh.php#hostname">Hostname</a>
+					<p>The address used to reach a machine, such as <code>banjo.rit.edu</code>. In an SSH command it follows the <code>user@</code> part.</p>
 				</li>
+			</ul>
+		</section>
 
+		<section class="glossary-section">
+			<a href="<?= $path ?>basics.php">
+				<h2>Basics</h2>
+			</a>
+			<ul class="glossary-list">
 				<li>
-					<a href="#text-editor" rel="noopener">Text editor</a>
-					<p>software used to edit plain text. <br><br>
-					Source code (typically shortened to "code" or "source") is text, so any text editor can be used to edit code. Vim, Notepad, and Nano are a few popular examples.</p>
+					<a href="<?= $path ?>basics.php#root-directory">Root directory</a>
+					<p>The top of the Unix file hierarchy, written as <code>/</code>. Every other path descends from it.</p>
 				</li>
-
 				<li>
-					<a href="#absolute-path" rel="noopener">Absolute path</a>
-					<p>specifies the full path from the root directory. ex. "/home/user/documents/file.txt"</p>
+					<a href="<?= $path ?>basics.php#absolute-path">Absolute path</a>
+					<p>A full path that starts from the root directory, such as <code>/home/user/documents/file.txt</code>. It points to the same place no matter where you currently are.</p>
 				</li>
-
 				<li>
-					<a href="#relative-path" rel="noopener">Relative path</a>
-					<p>specifies the location relative to the current working directory. <br><br>If you were working in '/home/user', you could just use `documents/file.txt` to refer to a txt file in the 'documents' directory. If you wanted to access a file in the parent directory, you could use `../file.txt`, where `..` points to the parent directory.</p>
+					<a href="<?= $path ?>basics.php#relative-path">Relative path</a>
+					<p>A path interpreted from your current directory, such as <code>documents/file.txt</code>. It means different things depending on where you are.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>basics.php#parent-directory"><code>..</code> / <code>.</code></a>
+					<p>Special directory entries: <code>..</code> refers to the parent directory, while <code>.</code> refers to the current directory.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>basics.php#ls"><code>ls</code></a>
+					<p>Lists the contents of a directory.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>basics.php#cd"><code>cd</code></a>
+					<p>Changes your current working directory.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>basics.php#pwd"><code>pwd</code></a>
+					<p>Prints the full path of your current working directory.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>basics.php#mkdir"><code>mkdir</code> / <code>rmdir</code></a>
+					<p>Create a new directory (<code>mkdir</code>) or remove an empty one (<code>rmdir</code>).</p>
+				</li>
+			</ul>
+		</section>
+
+		<section class="glossary-section">
+			<a href="<?= $path ?>permissions.php">
+				<h2>Permissions</h2>
+			</a>
+			<ul class="glossary-list">
+				<li>
+					<a href="<?= $path ?>permissions.php#permissions">Permissions</a>
+					<p>The rules that control who can read, write, or execute a file or directory, and who owns it.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>permissions.php#owner-group-other">Owner / group / other</a>
+					<p>The three audiences a permission applies to: the file's owner, the group it belongs to, and everyone else on the system.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>permissions.php#permission-types">Read / write / execute (<code>r</code>/<code>w</code>/<code>x</code>)</a>
+					<p>The three permission types: <code>r</code> lets you view, <code>w</code> lets you modify, and <code>x</code> lets you run a file or enter a directory.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>permissions.php#ls-l"><code>ls -l</code></a>
+					<p>Lists files in a detailed long format, including each file's permissions, owner, group, and size.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>permissions.php#octal-notation">Octal notation</a>
+					<p>A numeric way to express permissions, where read is 4, write is 2, and execute is 1. The values are added per audience to give a digit from 0 to 7.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>permissions.php#chmod"><code>chmod</code></a>
+					<p>The command used to change a file's or directory's permissions, using either octal or symbolic notation.</p>
+				</li>
+			</ul>
+		</section>
+
+		<section class="glossary-section">
+			<a href="<?= $path ?>apps-tools.php">
+				<h2>Apps &amp; Tools</h2>
+			</a>
+			<ul class="glossary-list">
+				<li>
+					<a href="<?= $path ?>apps-tools.php#sftp">SFTP</a>
+					<p>Secure File Transfer Protocol: a way to upload, download, and manage files between computers. It is built on SSH, so transfers are secure.</p>
+				</li>
+				<li>
+					<a href="<?= $path ?>apps-tools.php#nano">nano</a>
+					<p>A simple text editor that runs inside the terminal, handy for creating or editing files without a graphical interface.</p>
 				</li>
 
 

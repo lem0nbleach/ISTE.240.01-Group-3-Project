@@ -31,6 +31,7 @@ Because of that, the doctype, navigation and footer exist in exactly one file ea
 .
 ├── public_html/                  Web root — everything the server serves
 │   ├── index.php                 Home
+│   ├── ssh.php                   SSH
 │   ├── basics.php                Basics
 │   ├── permissions.php           Permissions
 │   ├── apps-tools.php            Apps & Tools
@@ -62,8 +63,8 @@ Practically everything that is not the page content itself lives in `public_html
 ## Conventions
 
 - Filenames are lowercase and hyphenated (`apps-tools.php`).
-- Navigation order: Home, Basics, Permissions, Apps & Tools, Glossary, About.
-- Navigation keys: `home`, `basics`, `permissions`, `apps`, `glossary`, `about`. References is linked from the footer, not the nav.
+- Navigation order: Home, SSH, Basics, Permissions, Apps & Tools, Glossary.
+- Navigation keys: `home`, `ssh`, `basics`, `permissions`, `apps`, `glossary`. References and About are linked from the footer, not the nav.
 - Page files contain no doctype, `<nav>`, `<footer>` or layout markup.
 - If something appears on more than one page, it belongs in `assets/inc/`.
 
