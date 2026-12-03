@@ -23,9 +23,9 @@
 		</p>
 		<h3><span id="permission-types">Permission Types</span></h3>
 		<ul>
-			<li><code>r</code> - Read permission. Allows a user to read the contents of a file or list the contents of a directory.</li>
-			<li><code>w</code> - Write permission. Allows a user to modify a file or create, remove, and modify entries within a directory.</li>
-			<li><code>x</code> - Execute permission. Allows a user to run a file or access files and directories within a directory when permitted.</li>
+			<li><span id="r"><code>r</code></span> - Read permission. Allows a user to read the contents of a file or list the contents of a directory.</li>
+			<li><span id="w"><code>w</code></span> - Write permission. Allows a user to modify a file or create, remove, and modify entries within a directory.</li>
+			<li><span id="x"><code>x</code></span> - Execute permission. Allows a user to run a file or access files and directories within a directory when permitted.</li>
 		</ul>
 	</section>
 

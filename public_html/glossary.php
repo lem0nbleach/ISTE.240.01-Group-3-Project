@@ -81,7 +81,7 @@
 						<em>⚠</em> - be careful! this command could do some damage to your computer if you don't know how to use it.
 					</p>
 					<li>
-						<a href="#ls" rel="noopener">ls</a>
+						<a href="<?= $path ?>basics.php#ls" rel="noopener">ls</a>
 						<p>Lists directory contents: all files and directories in the current directory
 							<br><br>
 						<strong>ls -a </strong>  lists all files (including hidden files)
@@ -91,28 +91,28 @@
 					</li>
 
 					<li>
-						<a href="#cd" rel="noopener">cd</a>
+						<a href="<?= $path ?>basics.php#cd" rel="noopener" rel="noopener">cd</a>
 						<p>Change directory. <br> Use cd <directory> to move to a different directory.</p>
 					</li>
 
 					<li>
-						<a href="#cp" rel="noopener">cp</a>
+						<a href="<?= $path ?>basics.php#cp" rel="noopener">cp</a>
 						<p>Copy a file or directory to another file/directory</p>
 					</li>
 
 					<li>
-						<a href="#pwd" rel="noopener">pwd</a>
+						<a href="<?= $path ?>basics.php#pwd" rel="noopener">pwd</a>
 						<p>Print working directory.
 							<br>
 							Displays the full path of the current directory.</p>
 					</li>
 					<li>
-						<a href="#mkdir" rel="noopener">mkdir</a>
+						<a href="<?= $path ?>basics.php#mkdir" rel="noopener">mkdir</a>
 						<p>Use `mkdir <directory>` to create a new directory with the specified name.</p>
 					</li>
 
 					<li>
-						<a href="#rmdir" rel="noopener"><em>⚠</em> rmdir</a>
+						<a href="<?= $path ?>basics.php#rmdir" rel="noopener"><em>⚠</em> rmdir</a>
 						<p> Removes a specified empty directory. 
 						<br>
 						Use `rmdir <directory>` to delete the specified empty directory.
@@ -120,45 +120,45 @@
 					</li>
 
 					<li>
-						<a href="#rm" rel="noopener"><em>⚠</em> rm</a>
+						<a href="<?= $path ?>basics.php#rm" rel="noopener"><em>⚠</em> rm</a>
 						<p>Removes a specified file. </p>
 					</li>
 
 					<li>
-						<a href="#man" rel="noopener">man</a>
+						<a href="<?= $path ?>basics.php#man" rel="noopener">man</a>
 						<p>Short for manual -- <strong>used with other commands to pull up an overview on how the command works </strong> (this kind of “help” page is called documentation)
 						<br>
 						(ex. man mkdir)
 						</p>
 					</li>
 					<li>
-						<a href="#touch" rel="noopener">touch</a>
+						<a href="<?= $path ?>basics.php#touch" rel="noopener">touch</a>
 						<p> Used to change file timestamps or create a new file.</p>
 					</li>
 					<li>
-						<a href="#move" rel="noopener">move</a>
+						<a href="<?= $path ?>basics.php#move" rel="noopener">move</a>
 						<p>Moves files to different directories.
 							(ex. move <current directory> <intended directory>)
 						</p>
 					</li>
 					<li>
-						<a href="#." rel="noopener">.</a>
+						<a href="<?= $path ?>basics.php#." rel="noopener">.</a>
 						<p>References the current directory <br> Note: cd . does nothing.</p>
 					</li>
 					<li>
-						<a href="#.." rel="noopener">..</a>
+						<a href="<?= $path ?>basics.php#.." rel="noopener">..</a>
 						<p>References the parent directory</p>
 					</li>
 					<li>
-						<a href="#~" rel="noopener">~</a>
+						<a href="<?= $path ?>basics.php#~" rel="noopener">~</a>
 						<p>References the home directory <br> cd ~ will return you to your home directory </p>
 					</li>
 					<li>
-						<a href="#*" rel="noopener">*</a>
+						<a href="<?= $path ?>basics.php#*" rel="noopener">*</a>
 						<p>Matches sequences of characters</p>
 					</li>
 					<li>
-						<a href="#?" rel="noopener">?</a>
+						<a href="<?= $path ?>basics.php#?" rel="noopener">?</a>
 						<p>Matches single characters</p>
 					</li>
 					<p>Both * and ? are often used as search functions, as they can quickly pull up specific files.</p>
@@ -172,15 +172,15 @@
 			
 			<ul class="glossary-list">
 					<li>
-						<a href="#r" rel="noopener">r</a>
+						<a href="<?= $path ?>permissions.php#r" rel="noopener" rel="noopener">r</a>
 						<p><strong>Read permission.</strong> Allows a user to read the contents of a file or list the contents of a directory.</p>
 					</li>
 					<li>
-						<a href="#w" rel="noopener">w</a>
+						<a href="<?= $path ?>permissions.php#w" rel="noopener">w</a>
 						<p> <strong>Write permission.</strong> Allows a user to modify a file or create, remove, and modify entries within a directory.</p>
 					</li>
 					<li>
-						<a href="#x" rel="noopener">x</a>
+						<a href="<?= $path ?>permissions.php#x" rel="noopener">x</a>
 						<p><strong>Execute permission.</strong> Allows a user to run a file or access files and directories within a directory when permitted.</p>
 					</li>
 		</section>
@@ -194,27 +194,27 @@
 			
 			<ul class="glossary-list">
 					<li>
-						<a href="#hostname" rel="noopener">ssh user@hostname</a>
+						<a href="<?= $path ?>ssh.php#hostname" rel="noopener">ssh user@hostname</a>
 						<p>This allows you to connect to the remote server using your credentials.</p>
 					</li>
 					<li>
-						<a href="#exit" rel="noopener">exit</a>
+						<a href="<?= $path ?>ssh.php#exit" rel="noopener">exit</a>
 						<p>This allows you to close the SSH connection.</p>
 					</li>
 					<li>
-						<a href="#lls" rel="noopener">lls</a>
+						<a href="<?= $path ?>ssh.php#lls" rel="noopener">lls</a>
 						<p>List files in the current local directory.</p>
 					</li>
 					<li>
-						<a href="#get-remote" rel="noopener">get remote-filename new-local-filename</a>
+						<a href="<?= $path ?>ssh.php#get-remote" rel="noopener">get remote-filename new-local-filename</a>
 						<p>Will download a file from the remote server into a new filename.</p>
 					</li>
 					<li>
-						<a href="#put-local" rel="noopener">put local-filename new-remote-filename</a>
+						<a href="<?= $path ?>ssh.php#put-local" rel="noopener">put local-filename new-remote-filename</a>
 						<p>Uploads a file to the remote server into a new filename.</p>
 					</li>
 					<li>
-						<a href="#exit" rel="noopener">exit</a>
+						<a href="<?= $path ?>ssh.php#exit" rel="noopener">exit</a>
 						<p>Closes the SFTP session.</p>
 					</li>
 		</section>
