@@ -1,5 +1,5 @@
 .hero {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -25,7 +25,7 @@
 }
 
 .hero-text {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 .hero-cursor {
@@ -34,7 +34,7 @@
   height: 0.95em;
   margin-left: 0.12em;
   vertical-align: text-bottom;
-  background-color: #69CC4D;
+  background-color: light-dark(#3b8626, #69CC4D);
   animation: hero-blink 500ms steps(1) infinite;
 }
 
@@ -89,7 +89,7 @@
 }
 
 .start-here h2 {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
   font-size: 34px;
   margin: 0 0 12px;
 }
@@ -146,14 +146,14 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 .card-cta {
   margin-top: auto;
   font-size: 16px;
   font-weight: 700;
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 /* The whole card is a link, so it lifts and grows on hover / keyboard focus. */
@@ -163,14 +163,14 @@
 }
 
 .card:focus-visible {
-  outline: 2px solid #69CC4D;
+  outline: 2px solid light-dark(#3b8626, #69CC4D);
   outline-offset: 3px;
 }
 
 .card h3 {
   margin: 0;
   font-size: 24px;
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 .card-featured h3 {
