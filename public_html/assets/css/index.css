@@ -79,3 +79,142 @@
   white-space: nowrap;
   border: 0;
 }
+
+/* Landing cards: a featured first step plus the rest of the tutorial. */
+.start-here {
+  box-sizing: border-box;
+  /* Wider than body text so the tiles feel generous on large screens. */
+  max-width: 1200px;
+  margin: 48px auto;
+}
+
+.start-here h2 {
+  color: #69CC4D;
+  font-size: 34px;
+  margin: 0 0 12px;
+}
+
+.start-here-intro {
+  margin: 0;
+  max-width: 70ch;
+  color: light-dark(#4a4a4a, #bdbdbd);
+}
+
+.card-grid {
+  list-style: none;
+  margin: 32px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Cancel the global list-item padding so cards sit flush in the grid. */
+.card-grid > li {
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+
+/* The first tile spans the full width and carries the "start here" role. */
+.card-grid > li.is-featured {
+  grid-column: 1 / -1;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  box-sizing: border-box;
+  padding: 32px;
+  border-radius: 14px;
+  background-color: light-dark(#f3f3f3, #222222);
+  color: inherit;
+  text-decoration: none;
+  will-change: transform;
+  transition: transform 180ms ease;
+}
+
+.card-featured {
+  padding: 40px;
+  border-radius: 16px;
+}
+
+.card-eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #69CC4D;
+}
+
+.card-cta {
+  margin-top: auto;
+  font-size: 16px;
+  font-weight: 700;
+  color: #69CC4D;
+}
+
+/* The whole card is a link, so it lifts and grows on hover / keyboard focus. */
+.card:hover,
+.card:focus-visible {
+  transform: translateY(-4px) scale(1.02);
+}
+
+.card:focus-visible {
+  outline: 2px solid #69CC4D;
+  outline-offset: 3px;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 24px;
+  color: #69CC4D;
+}
+
+.card-featured h3 {
+  font-size: 40px;
+}
+
+.card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: light-dark(#444444, #c9c9c9);
+}
+
+.card-featured p {
+  max-width: 55ch;
+  font-size: 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+
+  .card:hover,
+  .card:focus-visible {
+    transform: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .start-here {
+    margin: 24px auto;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .card-featured {
+    padding: 30px;
+  }
+
+  .card-featured h3 {
+    font-size: 32px;
+  }
+}
