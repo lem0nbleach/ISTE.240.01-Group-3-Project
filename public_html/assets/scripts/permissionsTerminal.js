@@ -12,10 +12,10 @@ var where = "/home/documents";
 
 // Choose the commands you want the user to do, in order, along with the hints here
 var steps = [
-  { command: "ls -la", hint: "the 'ls -la' command lists what is in this folder and the permissions attatched" },
+  { command: "ls -l", hint: "the 'ls -l' command lists what is in this folder and the permissions attatched" },
   { command: "chmod 755 my-script.sh", hint: "the 'chmod' command changes the permissions of a file (use code 755)" },
   { command: "chmod +w my-file.txt", hint: "the 'chmod +w' command adds write permission to the file" },
-  { command: "ls -la", hint: "the 'ls -la' command lists what is in this folder and the permissions attatched" }
+  { command: "ls -l", hint: "the 'ls -l' command lists what is in this folder and the permissions attatched" }
 ];
 
 var step = 0;
@@ -31,7 +31,7 @@ function promptUser() {
 }
 
 function runCommand(command) {
-  if (command === "ls -la") {
+  if (command === "ls -l") {
     // make it so the permissions actually change from start to finish, adding write adds write and 755 changes it.
     if (step === 0) {
       return "-r--r--r-- 1 user group 1024 Nov 10 12:00 my-script.sh<br>-r-xr-xr-- 1 user group 1024 Nov 10 12:00 my-file.txt";

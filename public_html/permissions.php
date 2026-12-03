@@ -30,7 +30,7 @@
 	</section>
 
 	<section class="content-box">
-		<h3>Viewing Permissions</h3>
+		<h2>Viewing Permissions</h2>
 		<p>
 			Use the <code id="ls-l">ls -l</code> command to display a detailed listing of files and directories, including their permissions. The first column displays the permissions assigned to the owner, group, and other users.
 		</p>
@@ -59,7 +59,9 @@ drwxr-xr-x 2 user group 4096 Nov 10 12:00 documents</span></code></pre>
 			Adding these values together produces a number between 0 and 7 for each permission group. 
 			These numbers can be used with the <code>chmod</code> command to modify file permissions.
 		</p>
-		<h3>Changing Permissions with <span id="chmod">chmod</span></h3>
+	</section>
+	<section class="content-box">
+		<h2>Changing Permissions with <span id="chmod">chmod</span></h2>
 		<p>
 			The <code>chmod</code> command is used to change file or directory permissions. 
 			Permissions can be modified using either octal notation or symbolic notation.
@@ -73,11 +75,16 @@ drwxr-xr-x 2 user group 4096 Nov 10 12:00 documents</span></code></pre>
 			Understanding permission formatting and octal values makes it easier to manage files, control access, and use commands like <code>chmod</code> safely. 
 			These permissions are commonly used when working with scripts, shared directories, and system files.
 		</p>
-
-		<h3>Try each permission change in this terminal.</h3>
-		<p>First, list the files and their permissions. Next, use chmod to change my-script.sh giving the owner read, write, and execute permissions, and the group and other users read and execute permissions.</p>
-		<p>Then, use chmod to add the <b>write</b> permission to my-file.txt without changing its existing read or write permissions.</p>
-		<p>Lastly, list the files and their permissions again to verify the changes.</p>
+	</section>
+	<section class="content-box">
+		<h2>Try each permission change in this terminal.</h2>
+		<!-- Turn these steps into an ordered list -->
+		<ol>
+			<li>List the files and their permissions using <code>ls -l</code>.</li>
+			<li>Use chmod to change my-script.sh giving the owner read, write, and execute permissions, and the group and other users read and execute permissions.</li>
+			<li>Use chmod to add the <b>write</b> permission to my-file.txt without changing its existing read or write permissions.</li>
+			<li>List the files and their permissions again using <code>ls -l</code> to verify the changes.</li>
+		</ol>
 		<div class="terminal">
 			<div class="screen" id="perms-screen"></div>
 			<form id="perms-form">
