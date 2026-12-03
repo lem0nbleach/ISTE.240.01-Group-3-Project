@@ -24,12 +24,12 @@ h1 {
 
 .glossary-section h2 {
     font-size: 34px;
-    color: #69CC4D;
+    color: light-dark(#3b8626, #69CC4D);
     margin: 0 0 10px;
 }
 
 .glossary-section > a h2:hover {
-    color: #69CC4D;
+    color: light-dark(#3b8626, #69CC4D);
 }
 
 .glossary-section a:hover h2 {
@@ -70,7 +70,7 @@ h1 {
 }
 
 .glossary-list li a:hover {
-    color: #69CC4D;
+    color: light-dark(#3b8626, #69CC4D);
 }
 
 .glossary-list li p {
