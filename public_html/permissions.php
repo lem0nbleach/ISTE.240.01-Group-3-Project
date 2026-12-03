@@ -2,6 +2,7 @@
 	$pageTitle = 'Permissions';
 	$activeNav = 'permissions';
 	$cssFile = 'content-page.css';
+	$hasQuiz = true;
 	$path = './';
 	include $path . 'assets/inc/header.php';
 ?>
@@ -85,4 +86,5 @@
 	</section>
 	<!-- Page content goes here. Each page sets $pageTitle and $activeNav above. -->
 
+<?php include $path . 'assets/inc/permissions-quiz.php'; ?>
 <?php include $path . 'assets/inc/footer.php'; ?>
