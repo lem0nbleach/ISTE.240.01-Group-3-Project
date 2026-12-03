@@ -9,41 +9,42 @@
 	<h1>References</h1>
 	
 	<div class="references-layout">
-		<!-- TO ADD MORE REFERENCES, COPY AND PASTE A SECTION "reference-section" AND THEN FILL IN INFORMATION THAT IS APPROPRIATE -->
-		<!-- TO ADD MORE REFERENCE LINKS, COPY AND PASTE THE "reference-link" DIV AND FILL IN APPROPRIATE INFORMATION -->
-		 
-		<!-- BOTH OF THESE SECTIONS ARE JUST FILLER FOR NOW -->
 		<section class="reference-section">
-			<a href="index.php">
-				<h2>Home Page</h2>
-			</a>
+			<h2>General UNIX Information</h2>
 			
 			<div class="reference-link">
-				<h3>What we cited | ex. "Information for SSH"</h3>
-				<a href="#">Insert link to style | ex. Citation For SSH</a>
+				<h3>UNIX Introduction Website</h3>
+				<a href="https://people.ischool.berkeley.edu/~kevin/unix-tutorial/section2.html">Citation for UNIX Introduction Website</a>
 			</div>
 
 			<div class="reference-link">
-				<h3>Example citation 2. "Information for SSH"</h3>
-				<a href="#">Insert link to style | ex. Citation For SSH</a>
+				<h3>DistroWatch Unix Guide</h3>
+				<a href="https://distrowatch.com/dwres.php?resource=beginners-intro">Citation for DistroWatch Unix Guide</a>
+			</div>
+
+			<div class="reference-link">
+				<h3>UC Berkeley SSH Tutorial</h3>
+				<a href="https://people.ischool.berkeley.edu/~kevin/unix-tutorial/section2.html">Citation for UC Berkeley SSH Tutorial</a>
 			</div>
 		</section>
 
 		<section class="reference-section">
-			<a href="basics.php">
-				<h2>Basics</h2>
-			</a>
-			
+			<h2>Style Guidelines</h2>
+
 			<div class="reference-link">
-				<h3>What we cited | ex. "Information for SSH"</h3>
-				<a href="#">Insert link to style | ex. Citation For SSH</a>
+				<h3>Dark Mode Color Palette</h3>
+				<a href="https://themeandcolor.com/blog/accessible-dark-mode-color-palette">Citation for Dark Mode Color Palette</a>
 			</div>
 
 			<div class="reference-link">
-				<h3>Example citation 2. "Information for SSH"</h3>
-				<a href="#">Insert link to style | ex. Citation For SSH</a>
+				<h3>Accessibility Light Mode Color Palette</h3>
+				<a href="https://ryanstutorials.net/linuxtutorial/">Citation for Linux Command Line Tutorial</a>
 			</div>
-		</section>
+
+			<div class="reference-link">
+				<h3>Color Palette Generator</h3>
+				<a href="https://accessibility.build/guides/accessible-color-palettes">Citation for Color Palette Generator</a>
+			</div>
 
 	</div>
 

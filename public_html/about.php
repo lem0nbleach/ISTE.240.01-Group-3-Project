@@ -54,7 +54,7 @@
 				<img src="./assets/images/team_photos/vincent-chud.jpg" alt="Vincent as a chud">
 			</div>
 			<span>Content Creator / Strategist</span>
-			<p>I love coding so much and making websites and web and mobile two. I helped develop the main content pages and writing php. I wrote a lot of the content initially, but it was refactored later.</p>
+			<p>Filled in work where we were lacking anything. Content, php, javascript, styling, you name it! The jack of all trades.</p>
 		</section>
 
 		<section class="team-member">

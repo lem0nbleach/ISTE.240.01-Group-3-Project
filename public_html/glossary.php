@@ -79,7 +79,7 @@
 			</a>
 				<ul class="glossary-list">
 					<p>
-						⚠ - be careful! this command could do some damage to your computer if you don't know how to use it.
+						<em>⚠</em> - be careful! this command could do some damage to your computer if you don't know how to use it.
 					</p>
 					<li>
 						<a href="#ls" rel="noopener">ls</a>
@@ -113,7 +113,7 @@
 					</li>
 
 					<li>
-						<a href="#rmdir" rel="noopener">⚠ rmdir</a>
+						<a href="#rmdir" rel="noopener"><em>⚠</em> rmdir</a>
 						<p> Removes a specified empty directory. 
 						<br>
 						Use `rmdir <directory>` to delete the specified empty directory.
@@ -121,7 +121,7 @@
 					</li>
 
 					<li>
-						<a href="#rm" rel="noopener">⚠ rm</a>
+						<a href="#rm" rel="noopener"><em>⚠</em> rm</a>
 						<p>Removes a specified file. </p>
 					</li>
 
@@ -223,7 +223,7 @@
 			</a>
 				<ul class="glossary-list">
 					<p>
-						⚠ - be careful! this command could do some damage to your computer if you don't know how to use it.
+						<em>⚠</em> - be careful! this command could do some damage to your computer if you don't know how to use it.
 					</p>
 					<li>
 						<a href="#ls" rel="noopener">ls</a>
@@ -257,7 +257,7 @@
 					</li>
 
 					<li>
-						<a href="#rmdir" rel="noopener">⚠ rmdir</a>
+						<a href="#rmdir" rel="noopener"><em>⚠</em> rmdir</a>
 						<p> Removes a specified empty directory. 
 						<br>
 						Use `rmdir <directory>` to delete the specified empty directory.
@@ -265,7 +265,7 @@
 					</li>
 
 					<li>
-						<a href="#rm" rel="noopener">⚠ rm</a>
+						<a href="#rm" rel="noopener"><em>⚠</em> rm</a>
 						<p>Removes a specified file. </p>
 					</li>
 
@@ -434,7 +434,7 @@
 			</a>
 				<ul class="glossary-list">
 					<p>
-						⚠ - be careful! this command could do some damage to your computer if you don't know how to use it.
+						<em>⚠</em> - be careful! this command could do some damage to your computer if you don't know how to use it.
 					</p>
 					<li>
 						<a href="#ls" rel="noopener">ls</a>
@@ -468,7 +468,7 @@
 					</li>
 
 					<li>
-						<a href="#rmdir" rel="noopener">⚠ rmdir</a>
+						<a href="#rmdir" rel="noopener"><em>⚠</em> rmdir</a>
 						<p> Removes a specified empty directory. 
 						<br>
 						Use `rmdir <directory>` to delete the specified empty directory.
@@ -476,7 +476,7 @@
 					</li>
 
 					<li>
-						<a href="#rm" rel="noopener">⚠ rm</a>
+						<a href="#rm" rel="noopener"><em>⚠</em> rm</a>
 						<p>Removes a specified file. </p>
 					</li>
 

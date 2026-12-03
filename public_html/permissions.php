@@ -34,10 +34,13 @@
 		<p>
 			Use the <code id="ls-l">ls -l</code> command to display a detailed listing of files and directories, including their permissions. The first column displays the permissions assigned to the owner, group, and other users.
 		</p>
-		<pre><code>ls -l
-		-rwxr-xr-- 1 user group 1024 Nov 10 12:00 my-script.sh
-		drwxr-xr-x 2 user group 4096 Nov 10 12:00 documents
-		</code></pre>
+
+		<div class="code-section">
+			<pre><code><span class="shell-prompt">user@tigersay:~$</span> <span class="shell-command">ls -l</span>
+<span class="shell-output">-rwxr-xr-- 1 user group 1024 Nov 10 12:00 my-script.sh
+drwxr-xr-x 2 user group 4096 Nov 10 12:00 documents</span></code></pre>
+		</div>
+
 		<p>
 			In the example above, <code>my-script.sh</code> is a file with read, write, and execute permissions for its owner, read and execute permissions for its group, and read permissions for other users. The <code>documents</code> directory has read, write, and execute permissions for its owner, and read and execute permissions for its group and other users.
 		</p>
