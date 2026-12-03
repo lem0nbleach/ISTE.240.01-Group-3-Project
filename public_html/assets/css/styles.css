@@ -522,6 +522,32 @@ img {
   height: auto;
 }
 
+.code-section {
+  background-color: #18321c;
+  color: #69CC4D;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.code-section pre {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.code-section pre, .code-section code {
+  font-family: inherit;
+}
+
+.code-section .shell-command {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.code-section .shell-output {
+  color: #c7d6ca;
+}
+
 /* Screen width constraints */
 @media (max-width: 800px) {
   /* Tighter page frame so content has room on phones. */
