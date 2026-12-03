@@ -79,7 +79,7 @@ main [id] {
    it stays legible even when the target is a heading whose text is green. */
 @keyframes target-flash {
   0%, 30% {
-    background-color: #69CC4D;
+    background-color: light-dark(#3b8626, #69CC4D);
     color: #000000;
   }
   100% {
@@ -128,7 +128,7 @@ main [id]:target {
 }
 
 .home-logo a {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
   font-size: 26px;
   font-weight: bold;
   text-decoration: none;
@@ -140,7 +140,7 @@ main [id]:target {
 }
 
 .home-logo > a.active {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 .nav-menu {
@@ -156,11 +156,11 @@ main [id]:target {
 }
 
 .nav-menu > a:hover {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 .nav-menu > a.active {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
   font-weight: bold;
 }
 
@@ -175,11 +175,11 @@ main [id]:target {
 }
 
 .nav-toggle:hover {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 .nav-toggle:focus-visible {
-  outline: 2px solid #69CC4D;
+  outline: 2px solid light-dark(#3b8626, #69CC4D);
   outline-offset: 2px;
 }
 
@@ -388,7 +388,7 @@ p {
 }
 
 .content-box h2 {
-  color:#69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 /* "Next section" call-to-action shown at the end of tutorial pages. */
@@ -419,7 +419,7 @@ p {
 }
 
 .next-section-link strong {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 .next-section-link:hover {
@@ -436,7 +436,7 @@ p {
 }
 
 .next-section--complete .next-section-label {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 @media (max-width: 800px) {
@@ -514,11 +514,11 @@ p {
 }
 
 .site-footer .footer-links a:hover {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 .site-footer .footer-links a[aria-current="page"] {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
   font-weight: bold;
   text-decoration: none;
 }
@@ -671,7 +671,7 @@ img {
 }
 
 .theme-toggle:hover {
-  color: #69CC4D;
+  color: light-dark(#3b8626, #69CC4D);
 }
 
 .theme-toggle:focus-visible {
