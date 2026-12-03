@@ -45,6 +45,17 @@ p {
   line-height: 1.6;
 }
 
+#page-subheader {
+    box-sizing: border-box;
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+
+    text-align: left;
+    line-height: 1.7;
+
+    color: light-dark(#131313, #d5d5d5);
+}
 a {
   text-decoration: none;
 }
@@ -358,10 +369,6 @@ li {
   padding: 10px;
   font-size: 18px;
   line-height: 1.6;
-}
-
-p {
-  max-width: 85ch;
 }
 
 p {
