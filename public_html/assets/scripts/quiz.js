@@ -38,7 +38,7 @@ document.querySelectorAll('[data-quiz]').forEach((form) => {
             question.disabled = true;
         });
 
-        const message = score === questions.length ? 'All correct! You’re ready for the next topic.' : 'Review the explanations, then give it another try.';
+        const message = score === questions.length ? 'All correct, Nice Job champ!' : 'Review the explanations, then give it another try.';
         result.textContent = `You scored ${score} out of ${questions.length}. ${message}`;
         submitButton.disabled = true;
         retryButton.hidden = false;
