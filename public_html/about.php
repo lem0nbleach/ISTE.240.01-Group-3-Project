@@ -32,10 +32,10 @@
 		<section class="team-member">
 			<div class="member-header">
 				<h2>Jack!</h2>
-				<img src="https://placecats.com/300/300" alt="Headshot of Tigersay team member">
+				<img src="./assets/images/team_photos/pumpkin-jack.jpeg" alt="Jack winking with pumpkin on his head">
 			</div>
 			<span>Interaction Designer</span>
-			<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nihil, est. Unde sunt esse consectetur non cupiditate dolorum quos qui quia earum ut quis reprehenderit perspiciatis, adipisci ex laudantium, deleniti magnam.</p>
+			<p>Wildly expanded what previously limited javascript knowledge I had with the creation of the lesson terminals. Wrote content for all the lessons and did some of the css styling for the site as well. </p>
 		</section>
 
 		<section class="team-member">
