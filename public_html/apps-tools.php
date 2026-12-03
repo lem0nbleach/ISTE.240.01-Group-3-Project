@@ -46,7 +46,6 @@
 			</form>
 			<script src="assets/scripts/sftpTerminal.js"></script>
 		</div>
-		<a href="<?= $path . 'apps-tools/sftp.php'?>">Learn More</a>
 	</section>
 
 	<section class="content-box">
