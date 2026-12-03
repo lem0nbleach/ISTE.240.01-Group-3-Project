@@ -20,7 +20,7 @@
 		</ul>
 
 		<h2>Try it yourself!</h2>
-		<p>Try connecting to RIT's banjo.rit.edu server using SSH. List the contents, and then exit the session.</p>
+		<p>Try connecting to RIT's banjo.rit.edu server using SSH. List the contents using the 'ls' command (you will learn more about this later), and then exit the session.</p>
 		<p><b>REMEMBER: Never enter your real password on a practice terminal </b></p>
 		<div class="terminal">
 			<div class="screen" id="ssh-screen"></div>
