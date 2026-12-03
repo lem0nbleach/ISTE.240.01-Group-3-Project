@@ -2,6 +2,7 @@
 	$pageTitle = 'Apps & Tools';
 	$activeNav = 'apps';
 	$cssFile = 'content-page.css';
+	$hasQuiz = true;
 	$path = './';
 	$courseComplete = true;
 	include $path . 'assets/inc/header.php';
@@ -55,5 +56,5 @@
 	</section>
 
 	
-
+<?php include $path . 'assets/inc/apps-tools-quiz.php'; ?>
 <?php include $path . 'assets/inc/footer.php'; ?>

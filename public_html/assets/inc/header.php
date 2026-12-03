@@ -29,6 +29,10 @@
 			echo '<link href="'. $path . 'assets/css/' . htmlspecialchars($cssFile) . '" rel="stylesheet">';
 		}
 	?>
+	<?php if (!empty($hasQuiz)) : ?>
+		<link href="<?= $path ?>assets/css/quiz.css" rel="stylesheet">
+		<script src="<?= $path ?>assets/scripts/quiz.js" defer></script>
+	<?php endif; ?>
 	<script src="assets/scripts/themeToggle.js" defer></script>
 	<script src="assets/scripts/navToggle.js" defer></script>
 </head>
