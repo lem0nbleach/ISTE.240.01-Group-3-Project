@@ -2,7 +2,7 @@
 	$pageTitle = 'Apps & Tools';
 	$activeNav = 'apps';
 	$cssFile = 'content-page.css';
-	$hasQuiz = false;
+	$hasQuiz = true;
 	$path = './';
 	$courseComplete = true;
 	include $path . 'assets/inc/header.php';
