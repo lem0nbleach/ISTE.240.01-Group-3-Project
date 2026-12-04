@@ -51,23 +51,6 @@
 					<a href="<?= $path ?>ssh.php#hostname">Hostname</a>
 					<p>The address used to reach a machine, such as <code>banjo.rit.edu</code>. In an SSH command it follows the <code>user@</code> part.</p>
 				</li>
-
-				<li>
-					<a href="ID GOES HERE" rel="noopener">Word</a>
-					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia natus quidem saepe optio veniam aut! Suscipit nesciunt quae minima. Esse minima ducimus cupiditate nam possimus ex cum natus consectetur voluptatibus.</p>
-				</li>
-
-				<li>
-					<a href="ID GOES HERE" rel="noopener">Word</a>
-					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia natus quidem saepe optio veniam aut! Suscipit nesciunt quae minima. Esse minima ducimus cupiditate nam possimus ex cum natus consectetur voluptatibus.</p>
-				</li>
-
-				<li>
-					<a href="ID GOES HERE" rel="noopener">Word</a>
-					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia natus quidem saepe optio veniam aut! Suscipit nesciunt quae minima. Esse minima ducimus cupiditate nam possimus ex cum natus consectetur voluptatibus.</p>
-				</li>
-
-
 				
 			</ul>
 	
